@@ -1,6 +1,6 @@
 #  Melody Tune
 
-> **카카오맵 기반 오프라인 악기점 탐색 · AI 리뷰 키워드 요약 · 매장/상품 관리 웹 플랫폼**
+> **지도 기반 오프라인 악기점 탐색 · AI 리뷰 키워드 요약 · 매장/상품 관리 웹 플랫폼**
 
 [![Java](https://img.shields.io/badge/Java-17-007396?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
