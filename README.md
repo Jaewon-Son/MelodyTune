@@ -7,6 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-NLP%20Server-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![H2 Database](https://img.shields.io/badge/H2-Database-004088?style=flat-square)](https://www.h2database.com/)
+[![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)](https://www.thymeleaf.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Kakao Maps](https://img.shields.io/badge/Kakao%20Maps-API-FFCD00?style=flat-square&logo=kakao&logoColor=black)](https://apis.map.kakao.com/)
 
